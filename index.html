@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rose Day - For You My Love ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="rose-loader">🌹</div>
+            <h2>For My Love...</h2>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container" id="mainContainer">
+        <!-- Floating Background Elements -->
+        <div class="floating-elements">
+            <div class="float-element float-1">💕</div>
+            <div class="float-element float-2">💐</div>
+            <div class="float-element float-3">✨</div>
+            <div class="float-element float-4">💕</div>
+            <div class="float-element float-5">🌸</div>
+        </div>
+
+        <!-- Intro Section -->
+        <div class="intro-section">
+            <h1 class="title-main">🌹 Rose Day 🌹</h1>
+            <p class="intro-text">Scroll down to reveal something special...</p>
+        </div>
+
+        <!-- Rose Animation Section -->
+        <section class="rose-section">
+            <div class="rose-container-main">
+                <div class="rose-wrapper">
+                    <svg class="rose-animated" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Rose petals with animation -->
+                        <g class="petal petal-1">
+                            <circle cx="50" cy="25" r="8" fill="#ff1493" opacity="0.9"/>
+                        </g>
+                        <g class="petal petal-2">
+                            <circle cx="65" cy="32" r="8" fill="#ff1493" opacity="0.85"/>
+                        </g>
+                        <g class="petal petal-3">
+                            <circle cx="72" cy="48" r="8" fill="#ff1493" opacity="0.8"/>
+                        </g>
+                        <g class="petal petal-4">
+                            <circle cx="65" cy="63" r="8" fill="#ff1493" opacity="0.85"/>
+                        </g>
+                        <g class="petal petal-5">
+                            <circle cx="50" cy="70" r="8" fill="#ff1493" opacity="0.9"/>
+                        </g>
+                        <g class="petal petal-6">
+                            <circle cx="35" cy="63" r="8" fill="#ff1493" opacity="0.85"/>
+                        </g>
+                        <g class="petal petal-7">
+                            <circle cx="28" cy="48" r="8" fill="#ff1493" opacity="0.8"/>
+                        </g>
+                        <g class="petal petal-8">
+                            <circle cx="35" cy="32" r="8" fill="#ff1493" opacity="0.85"/>
+                        </g>
+                        
+                        <!-- Inner petals -->
+                        <circle cx="55" cy="40" r="6" fill="#ff69b4" opacity="0.95"/>
+                        <circle cx="50" cy="42" r="5" fill="#ff1493" opacity="0.9"/>
+                        <circle cx="50" cy="48" r="4" fill="#c21e5e"/>
+                        
+                        <!-- Stem -->
+                        <line x1="50" y1="75" x2="50" y2="100" stroke="#228b22" stroke-width="2.5"/>
+                        
+                        <!-- Leaves -->
+                        <ellipse cx="44" cy="83" rx="4" ry="8" fill="#2ecc71" transform="rotate(-25 44 83)"/>
+                        <ellipse cx="56" cy="88" rx="4" ry="8" fill="#27ae60" transform="rotate(25 56 88)"/>
+                    </svg>
+                </div>
+                <div class="light-effect"></div>
+            </div>
+            <h2 class="rose-title">This Rose is for You</h2>
+        </section>
+
+        <!-- Messages Section -->
+        <section class="messages-section">
+            <div class="message-card card-1">
+                <div class="card-icon">💕</div>
+                <h3>My Feelings</h3>
+                <p>Just like this rose, my love for you is eternal and pure.</p>
+                <p class="hidden-text">Every single moment with you feels like a dream...</p>
+            </div>
+
+            <div class="message-card card-2">
+                <div class="card-icon">✨</div>
+                <h3>You are Special</h3>
+                <p>Every petal represents the beauty I see in you.</p>
+                <p class="hidden-text">You light up my world like nothing else can...</p>
+            </div>
+
+            <div class="message-card card-3">
+                <div class="card-icon">💖</div>
+                <h3>Forever Yours</h3>
+                <p>Every moment with you is special and unforgettable.</p>
+                <p class="hidden-text">I promise to love you more with each passing day...</p>
+            </div>
+
+            <div class="message-card card-4">
+                <div class="card-icon">🌟</div>
+                <h3>My Everything</h3>
+                <p>You make my world colorful and complete!</p>
+                <p class="hidden-text">Thank you for being my sunshine and my everything!</p>
+            </div>
+        </section>
+
+        <!-- Interactive Buttons Section -->
+        <section class="action-section">
+            <div class="button-group">
+                <button class="btn btn-primary" onclick="revealSecret()">
+                    <span class="btn-text">💝 Reveal Secret 💝</span>
+                    <span class="btn-glow"></span>
+                </button>
+                <button class="btn btn-secondary" onclick="showSurprise()">
+                    <span class="btn-text">🎉 Click for Surprise 🎉</span>
+                    <span class="btn-glow"></span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Secret Message -->
+        <section class="secret-section" id="secretSection">
+            <div class="secret-container">
+                <h3>🌹 A Secret for You 🌹</h3>
+                <div class="secret-message">
+                    <p class="secret-line">No words can express how much I love you...</p>
+                    <p class="secret-line">But let me try to show it every single day.</p>
+                    <p class="secret-line">You are my greatest blessing,</p>
+                    <p class="secret-line">My reason to smile,</p>
+                    <p class="secret-line">And my forever.</p>
+                    <p class="secret-line final-line">Happy Rose Day, My Love! 🌹❤️</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Made with <span class="heart-beat">❤️</span> for my love</p>
+        </footer>
+    </div>
+
+    <!-- Floating Message -->
+    <div class="floating-msg" id="floatingMsg">
+        You're my everything! 🌹❤️
+    </div>
+
+    <!-- Particle Container -->
+    <div id="particleContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
